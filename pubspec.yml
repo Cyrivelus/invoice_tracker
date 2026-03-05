@@ -1,0 +1,38 @@
+name: invoice_tracker
+description: "Projet FactorFlow Mobile Bootcamp 2026 - Gestion de factures"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  shared_preferences: ^2.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  # Déclaration des fichiers de données
+  assets:
+    - assets/data/mock_data.json
+    - assets/icon/icon.png
+
+# Configuration spécifique pour les icônes (BIEN ALIGNÉ À GAUCHE)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/icon.png"
